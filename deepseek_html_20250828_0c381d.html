@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محل بلايستيشن - الحجز أونلاين</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>محل بلايستيشن - حجز أونلاين</h1>
+    </header>
+
+    <main>
+        <section class="booking-form">
+            <h2>نموذج الحجز</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="name">الاسم بالكامل:</label>
+                    <input type="text" id="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">رقم الهاتف:</label>
+                    <input type="tel" id="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">التاريخ:</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">الوقت:</label>
+                    <input type="time" id="time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="hours">عدد الساعات:</label>
+                    <select id="hours" required>
+                        <option value="">اختر عدد الساعات</option>
+                        <option value="1">1 ساعة</option>
+                        <option value="2">2 ساعات</option>
+                        <option value="3">3 ساعات</option>
+                        <option value="4">4 ساعات</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="console">نوع الجهاز:</label>
+                    <select id="console" required>
+                        <option value="">اختر نوع الجهاز</option>
+                        <option value="ps5">PlayStation 5</option>
+                        <option value="ps4">PlayStation 4</option>
+                        <option value="ps3">PlayStation 3</option>
+                    </select>
+                </div>
+
+                <button type="submit">احجز الآن</button>
+            </form>
+        </section>
+
+        <section class="bookings-list">
+            <h2>الحجوزات</h2>
+            <div id="bookings"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2023 محل البلايستيشن. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
